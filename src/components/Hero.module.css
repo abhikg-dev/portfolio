@@ -1,0 +1,229 @@
+.hero {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 88px 24px 68px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(32px, 5vw, 56px);
+  align-items: center;
+}
+
+.intro {
+  min-width: 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 99px;
+  background: var(--cobalt-soft);
+  border: 1px solid rgba(38, 55, 168, 0.25);
+  font-family: var(--font-dm-mono), monospace;
+  font-size: 12.5px;
+  color: var(--cobalt);
+  margin-bottom: 20px;
+}
+
+.badgeDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 3px var(--gold-soft);
+}
+
+.name {
+  font-size: clamp(36px, 4.6vw, 54px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.nameAccent {
+  color: var(--cobalt);
+}
+
+.subtitle {
+  margin-top: 18px;
+  max-width: 50ch;
+  font-size: clamp(16.5px, 1.9vw, 19px);
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--soft);
+}
+
+.location {
+  margin-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-dm-mono), monospace;
+  font-size: 13.5px;
+  color: var(--subtle);
+}
+
+.actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 14.5px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.primaryBtn {
+  background: var(--cobalt);
+  border: 1px solid var(--cobalt);
+  color: #ffffff;
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  background: var(--cobalt-hover);
+  box-shadow: 0 6px 20px var(--cobalt-glow);
+}
+
+.secondaryBtn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--ink);
+}
+
+.secondaryBtn:hover {
+  transform: translateY(-2px);
+  border-color: var(--cobalt);
+  color: var(--cobalt);
+}
+
+/* Crisp PaperBill Engineering Ledger Card */
+.ledgerCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(20, 24, 58, 0.06);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ledgerCard:hover {
+  border-color: var(--cobalt);
+  box-shadow: 0 16px 36px var(--cobalt-glow);
+}
+
+.ledgerHeader {
+  padding: 14px 20px;
+  background: var(--cobalt);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ledgerTitle {
+  font-family: var(--font-dm-mono), monospace;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.ledgerStatus {
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: var(--gold);
+  color: var(--ink);
+  font-family: var(--font-dm-mono), monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.ledgerBody {
+  padding: 8px 20px;
+}
+
+.ledgerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.ledgerRow:last-child {
+  border-bottom: 0;
+}
+
+.ledgerLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--soft);
+}
+
+.ledgerValue {
+  padding: 3px 10px;
+  border-radius: 5px;
+  background: var(--surface-tint);
+  border: 1px solid var(--border);
+  font-family: var(--font-dm-mono), monospace;
+  font-size: 12px;
+  color: var(--cobalt);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.ledgerFooter {
+  padding: 14px 20px;
+  background: var(--surface-soft);
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.barcode {
+  width: 150px;
+  height: 24px;
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.ledgerId {
+  font-family: var(--font-dm-mono), monospace;
+  font-size: 11.5px;
+  color: var(--subtle);
+}
+
+@media (max-width: 960px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 56px 24px 48px;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    padding: 40px 18px 36px;
+  }
+
+  .ledgerRow {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
